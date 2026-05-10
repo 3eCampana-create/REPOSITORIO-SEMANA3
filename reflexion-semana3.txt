@@ -1,0 +1,5 @@
+============================
+REFLEXIÓN - SEMANA 3
+============================
+
+La importancia de Git en el desarrollo de software es enorme, más del 95porciento de desarrolladores utilizan Git por su historial de guardado de los proyectos realizados. Esto ayuda a que la comunidad trabaje en equipo, recuperar versiones anteriores, identifica los cambios realizados, además facilita el seguimiento de procesos y evita perder información importante durante el desarrollo del software.
