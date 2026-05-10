@@ -1,0 +1,9 @@
+============================
+COMANDOS GIT
+============================
+
+REPOSITORIO : Es un sitio donde podemos guardar nuestra información de desarrollo de software de una manera pública enfocado al almacenamiento de datos o documento.
+
+COMMIT : Es un comando de guardado que lo puedes hacer instantáneo de tu proyecto en un momento específico, permite registrar qué se modificó, quién y cuándo, facilitando volver a versiones anteriores.
+
+PUSH : Básicamente es empujar, es un comando que se utiliza para subir cambios desde tu repositorio local como el teléfono a un repositorio remoto como GitHub.
